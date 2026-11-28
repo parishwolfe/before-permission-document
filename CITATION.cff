@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you reuse or adapt this work, please cite it as below."
+title: "Before Permission: Universal Physical Sovereignty"
+abstract: "A natural-rights philosophy of matter, energy and individual agency."
+authors:
+  - family-names: Wolfe
+    given-names: Parish
+license: CC-BY-4.0
+repository-code: "https://github.com/parishwolfe/before-permission-document"
+url: "https://github.com/parishwolfe/before-permission-document"
+date-released: 2026-11-28
+keywords:
+  - natural rights
+  - political philosophy
+  - human nature
+  - government
+  - matter and energy
+preferred-citation:
+  type: generic
+  title: "Before Permission: Universal Physical Sovereignty"
+  authors:
+    - family-names: Wolfe
+      given-names: Parish
+  year: 2026
+  url: "https://github.com/parishwolfe/before-permission-document"
