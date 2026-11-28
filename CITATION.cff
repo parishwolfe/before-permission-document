@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you reuse or adapt this work, please cite it as below."
 title: "Before Permission: Universal Physical Sovereignty"
-abstract: "A natural-rights philosophy of matter, energy and individual agency."
+abstract: "Every human being possesses, by virtue of existence, an equal inherent entitlement to the physical universe: to access, understand, acquire, possess, use and transform matter and energy. That entitlement does not originate in institutional permission."
 authors:
   - family-names: Wolfe
     given-names: Parish
 license: CC-BY-4.0
 repository-code: "https://github.com/parishwolfe/before-permission-document"
-url: "https://github.com/parishwolfe/before-permission-document"
+url: "https://parishwolfe.github.io/before-permission-document/"
 date-released: 2026-11-28
 keywords:
   - natural rights
@@ -15,6 +15,7 @@ keywords:
   - human nature
   - government
   - matter and energy
+  - Universal Physical Sovereignty
 preferred-citation:
   type: generic
   title: "Before Permission: Universal Physical Sovereignty"
@@ -22,4 +23,4 @@ preferred-citation:
     - family-names: Wolfe
       given-names: Parish
   year: 2026
-  url: "https://github.com/parishwolfe/before-permission-document"
+  url: "https://parishwolfe.github.io/before-permission-document/"

@@ -8,6 +8,7 @@ Every human being possesses, by virtue of existence, an equal inherent entitleme
 
 ## Read the paper
 
+- [Read online](https://parishwolfe.github.io/before-permission-document/)
 - [Markdown](Before_Permission.md)
 - [PDF](Before_Permission.pdf)
 - [LaTeX source](Before_Permission.tex)
@@ -18,6 +19,6 @@ This work is licensed under the [Creative Commons Attribution 4.0 International 
 
 Suggested citation:
 
-> Wolfe, P. (2026). *Before Permission: Universal Physical Sovereignty*. https://github.com/parishwolfe/before-permission-document
+> Wolfe, P. (2026). *Before Permission: Universal Physical Sovereignty*. https://parishwolfe.github.io/before-permission-document/
 
 GitHub's **Cite this repository** button provides APA and BibTeX formats from [CITATION.cff](CITATION.cff).
